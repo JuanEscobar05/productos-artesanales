@@ -1,0 +1,120 @@
+
+/* Header fijo superior */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffb347;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    border-radius: 0 0 10px 10px;
+  }
+  
+  /* Logo */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+  }
+  
+  .logo img {
+    height: 60px;
+    width: 60px;
+    border-radius: 5px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  /* Efecto al pasar el mouse sobre el logo */
+  
+  .logo img:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 15px 4px rgba(255, 255, 255, 0.7);
+  }
+  
+  /* Botón de login */
+  .login-link {
+    background: white;
+    color: #e67300;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  
+  .login-link:hover {
+    background: #ffe0b3;
+  }
+
+
+
+/* Contenedor principal */
+.home-container {
+    padding: 20px;
+    font-family: sans-serif;
+    background-image: url('/fondo-home.jpg')
+  }
+  
+  /* Título principal */
+  .titulo-principal {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+  }
+  
+  /* Caja por categoría */
+  .categoria-box {
+    background: #ffffff;
+    border: 2px solid #ffb347;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 8px rgba(255, 179, 71, 0.4);
+  }
+  
+  /* Título de cada categoría */
+  .categoria-titulo {
+    margin-bottom: 15px;
+    color: #e67300;
+    font-size: 24px;
+    border-bottom: 1px solid #ffcc80;
+    padding-bottom: 5px;
+  }
+  
+  /* Grid de productos */
+  .productos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  /* Estilo de cada producto */
+  .producto-card {
+    flex: 1 1 200px;
+    background: linear-gradient(145deg, #fff7e6, #fff);
+    border: 2px solid #ffcf6b;
+    border-radius: 10px;
+    padding: 15px;
+    transition: box-shadow 0.3s, transform 0.2s;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  /* Efecto al hacer hover o click */
+  .producto-card:hover,
+  .producto-card:active {
+    box-shadow: 0 0 20px 4px rgba(255, 179, 71, 0.7);
+    transform: scale(1.02);
+  }
+  
+  /* Producto agotado */
+  .agotado {
+    opacity: 0.6;
+    border-style: dashed;
+  }

@@ -1,0 +1,44 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Mermelada de frambuesa",
+      "descripcion": "Hecha con fruta natural",
+      "precio": 5.5,
+      "categoria": "Mermeladas",
+      "disponible": true
+    },
+    {
+      "id": "2",
+      "nombre": "Salsa picante",
+      "descripcion": "Salsa artesanal con ají",
+      "precio": 6,
+      "categoria": "Salsas",
+      "disponible": true
+    },
+    {
+      "id": "3",
+      "nombre": "Pepinillos en conserva",
+      "descripcion": "Pepinillos con especias",
+      "precio": 4.5,
+      "categoria": "Conservas",
+      "disponible": false
+    },
+    {
+      "id": "fea3",
+      "nombre": "Mermelada de Coco",
+      "descripcion": "moras y coco",
+      "precio": 10000,
+      "categoria": "Mermeladas",
+      "disponible": false
+    },
+    {
+      "id": "eea5",
+      "nombre": "Arequipe",
+      "descripcion": "dulce",
+      "precio": 3000,
+      "categoria": "Salsa",
+      "disponible": false
+    }
+  ]
+}
